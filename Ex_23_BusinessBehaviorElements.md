@@ -1,0 +1,1 @@
+![Ex_23_BusinessBehaviorElements](https://raw.githubusercontent.com/smeagol74/semod/master/src/test/puml/Ex_23_BusinessBehaviorElements.svg)
